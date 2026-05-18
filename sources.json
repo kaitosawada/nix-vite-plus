@@ -1,6 +1,6 @@
 {
   "version": "0.1.21",
-  "hash": "sha256-d06P6MfdkkorKp3GvwMWeEIXAEB8eI0YMO8bdOZHmJk=",
+  "hash": "sha256-wORYISeEu+dT6pAZEayWzcvm9mZeMjfJVHY9Gc/SnFc=",
   "platforms": {
     "x86_64-linux": {
       "url": "https://registry.npmjs.org/@voidzero-dev/vite-plus-cli-linux-x64-gnu/-/vite-plus-cli-linux-x64-gnu-0.1.21.tgz",
